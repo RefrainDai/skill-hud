@@ -1,0 +1,17 @@
+# Only the reviewed source files in this directory belong in a release.
+*
+!/.gitignore
+!/README.md
+!/PRIVACY.md
+!/adapters.py
+!/hud_switch.py
+!/t3_status.py
+!/indicator.py
+!/windows_bar.pyw
+!/test_hud.py
+!/test_switches.py
+!/test_adapters.py
+!/active.svg
+!/idle.svg
+!/error.svg
+!/attention.svg
